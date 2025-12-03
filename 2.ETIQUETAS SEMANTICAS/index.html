@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etiquetas Semánticas HTML</title>
+    <style type="text/css">
+        * {box-sizing: border-box;margin: 0;}
+        header {background-color: rgb(250, 221, 184);height: 200px;}
+        nav {text-align: right; background-color: rgb(240, 210, 170);color: darkgoldenrod;}
+        nav li {display: inline-block;padding: 10px;}
+        div {background-color: black;color: rgb(240, 184, 116);}
+        main {background-color: rgb(248, 218, 176);height: 300px;}
+        section {background-color: rgb(253, 226, 190);width: 60%;float: left;height: 100%;}
+        article {background-color: antiquewhite;height: 50%;}
+        aside {width: 40%;background-color: rgb(219, 197, 156);float: left;height: 100%;}
+        footer {background-color: rgb(223, 191, 133);height: 150px;text-align: center;padding: 40px;}
+        nav a {text-decoration: none;color: yellow;}
+        nav a:hover {color: darkgoldenrod;font-weight: bold;}
+    </style>
+</head>
+<body>
+    <div id="cabecera">
+    <header>
+    <h1>Distribuciones Pérez</h1>
+    </header>
+    </div>
+    <nav>
+        <ul>
+            <li>Quienes somos</li>
+            <li>Donde estamos</li>
+            <li>Tienda</li>
+        </ul>
+    </nav>
+    <main>
+        <section id="novedades">
+            <article>
+                <h2>Nuevos Taladros Bosch</h2>
+                <p>Han llegado unos estupendos taladros muy económicos</p>
+            </article>
+            <article>
+                <h2>Rebajas en mobiliario</h2>
+                <p>Este mes obtenga un 20% de descuento con nuestro carnet de socio</p>
+            </article>
+        </section>
+        <aside>
+            <p>Visite nuestras nuevas inatalaciones en Alcazar De San Juan</p>
+        </aside>
+    </main>
+    <footer>
+        (c)Distribuciones Pérez
+    </footer>
+</body>
+</html>
